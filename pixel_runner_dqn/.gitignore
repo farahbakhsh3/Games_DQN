@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+runs/
+*.npz
+runner_highscore.txt

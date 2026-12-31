@@ -1,0 +1,7 @@
+# Any recent Python 3 that TensorFlow supports (3.9 - 3.12 are safe choices).
+# The project runs on the CPU only, so the plain wheel is enough. On Linux the smaller
+# "tensorflow-cpu" package works too.
+tensorflow
+numpy
+matplotlib
+pygame
